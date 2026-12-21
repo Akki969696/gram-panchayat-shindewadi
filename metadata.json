@@ -1,0 +1,6 @@
+{
+  "name": "ग्रामपंचायत शिंदेवाडी",
+  "description": "ग्रामपंचायत शिंदेवाडी, ता. माढा, जि. सोलापूर यांचे अधिकृत डिजिटल माहिती पोर्टल — परिचय, पदाधिकारी, ग्रामसभा, शासकीय योजना, विकासकामे व नागरिक सेवा.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
